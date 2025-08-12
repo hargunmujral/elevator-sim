@@ -1,0 +1,73 @@
+Simulation Report (1000 requests)
+--------------------------------------------------
+Wait Times (s):
+  avg = 75.52  max = 253
+  p50 = 59.00  p90 = 188.40  p99 = 253.00
+
+Flight Times (s):
+  avg = 14.17  max = 29
+  p50 = 14.00  p90 = 26.00  p99 = 29.00
+
+Mean Wait by Floor:
+  Floor  0: 67.96s
+  Floor  1: 48.29s
+  Floor  2: 46.41s
+  Floor  3: 32.76s
+  Floor  4: 70.36s
+  Floor  5: 74.29s
+  Floor  6: 64.10s
+  Floor  7: 68.14s
+  Floor  8: 80.29s
+  Floor  9: 69.80s
+  Floor 10: 80.40s
+  Floor 11: 56.67s
+  Floor 12: 63.69s
+  Floor 13: 55.47s
+  Floor 14: 80.62s
+  Floor 15: 59.00s
+  Floor 16: 48.00s
+  Floor 17: 50.50s
+  Floor 18: 50.10s
+  Floor 19: 48.67s
+  Floor 20: 62.08s
+  Floor 21: 47.60s
+  Floor 22: 52.20s
+  Floor 23: 58.30s
+  Floor 24: 96.38s
+  Floor 25: 104.60s
+  Floor 26: 185.33s
+  Floor 27: 182.92s
+  Floor 28: 196.00s
+  Floor 29: 253.00s
+
+MSE by Floor (vs global mean wait):
+  Floor  0: 3685.39
+  Floor  1: 3760.30
+  Floor  2: 3352.70
+  Floor  3: 4262.42
+  Floor  4: 1650.41
+  Floor  5: 981.86
+  Floor  6: 740.90
+  Floor  7: 543.34
+  Floor  8: 2228.19
+  Floor  9: 760.03
+  Floor 10: 1844.49
+  Floor 11: 422.52
+  Floor 12: 1307.71
+  Floor 13: 721.60
+  Floor 14: 3615.78
+  Floor 15: 1854.60
+  Floor 16: 757.13
+  Floor 17: 907.55
+  Floor 18: 981.63
+  Floor 19: 1030.11
+  Floor 20: 2721.60
+  Floor 21: 1181.34
+  Floor 22: 2520.40
+  Floor 23: 2643.24
+  Floor 24: 1044.71
+  Floor 25: 2224.92
+  Floor 26: 12920.74
+  Floor 27: 12372.73
+  Floor 28: 14516.39
+  Floor 29: 31500.57
